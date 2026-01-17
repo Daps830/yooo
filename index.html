@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coffee Corner — Fresh. Local. Friendly.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Coffee Corner</h1>
+      <nav class="nav">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <h2>Fresh roasted coffee — neighborhood taste</h2>
+        <p>Handcrafted drinks, locally sourced beans, cozy atmosphere.</p>
+        <a class="btn" href="#menu">See Our Menu</a>
+      </div>
+    </section>
+
+    <section id="menu" class="container menu">
+      <h3>Popular Drinks</h3>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80&auto=format&fit=crop" alt="Espresso">
+          <h4>Espresso</h4>
+          <p>Rich, velvety single-origin shots.</p>
+          <p class="price">$2.50</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505773278895-8612f1e6b16a?w=800&q=80&auto=format&fit=crop" alt="Cappuccino">
+          <h4>Cappuccino</h4>
+          <p>Classic, balanced crema with steamed milk.</p>
+          <p class="price">$3.75</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=800&q=80&auto=format&fit=crop" alt="Cold Brew">
+          <h4>Cold Brew</h4>
+          <p>Smooth, slow-steeped for bold flavor.</p>
+          <p class="price">$4.00</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3>About Us</h3>
+      <p>At Coffee Corner we roast small batches and craft each drink with care. Stop by for morning pickup or linger over a book in our sunny back room.</p>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>Contact & Orders</h3>
+      <p>Questions? Pre-orders? Tell us below and we'll get back to you.</p>
+      <form id="contactForm" class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Coffee Corner — 123 Brew St, Yourtown</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
